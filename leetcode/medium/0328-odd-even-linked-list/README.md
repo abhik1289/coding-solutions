@@ -40,9 +40,9 @@ Output: [2,3,6,7,1,5,4]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 8.1 MB  
-**Submitted:** 2026-12-07T05:58:46.520Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 15.9 MB (beats 6.09%)  
+**Submitted:** 2026-12-07T05:58:51.592Z  
 
 ```cpp
 /**
