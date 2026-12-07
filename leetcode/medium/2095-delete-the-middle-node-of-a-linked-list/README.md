@@ -56,9 +56,9 @@ Node 0 with value 2 is the only node remaining after removing node 1.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 8.3 MB  
-**Submitted:** 2026-12-07T18:09:02.288Z  
+**Runtime:** 4 ms (beats 28.34%)  
+**Memory:** 311.9 MB (beats 72.04%)  
+**Submitted:** 2026-12-07T18:09:07.723Z  
 
 ```cpp
 /**
