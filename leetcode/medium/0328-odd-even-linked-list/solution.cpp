@@ -15,7 +15,10 @@ public:
     ListNode* oddEvenList(ListNode* head) {
 
         if (!head || !head->next)
-            return NULL;
+            return head;
+        
+        // if()
+
 
         ListNode* curr = head;
 
