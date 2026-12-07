@@ -54,9 +54,9 @@ Explanation: There is no cycle in the linked list.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms  
-**Memory:** 8 MB  
-**Submitted:** 2026-12-07T18:51:39.659Z  
+**Runtime:** 10 ms (beats 51.04%)  
+**Memory:** 12 MB (beats 11.14%)  
+**Submitted:** 2026-12-07T18:51:50.225Z  
 
 ```cpp
 /**
