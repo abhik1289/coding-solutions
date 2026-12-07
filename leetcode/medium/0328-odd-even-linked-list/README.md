@@ -41,8 +41,8 @@ Output: [2,3,6,7,1,5,4]
 
 **Language:** C++  
 **Runtime:** 0 ms  
-**Memory:** 8.2 MB  
-**Submitted:** 2026-12-07T05:57:50.396Z  
+**Memory:** 8.1 MB  
+**Submitted:** 2026-12-07T05:58:46.520Z  
 
 ```cpp
 /**
@@ -62,7 +62,10 @@ public:
     ListNode* oddEvenList(ListNode* head) {
 
         if (!head || !head->next)
-            return NULL;
+            return head;
+        
+        // if()
+
 
         ListNode* curr = head;
 
